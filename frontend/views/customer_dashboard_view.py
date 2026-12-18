@@ -96,7 +96,7 @@ class CustomerOverviewPanel(ctk.CTkFrame):
         c_top.pack(fill="x", padx=20, pady=(16, 8))
         ctk.CTkLabel(
             c_top,
-            text="AEGISBANK PLATINUM",
+            text="VAULTXBANK PLATINUM",
             font=FONTS["small_bold"],
             text_color=COLORS["cyan"],
         ).pack(side="left")

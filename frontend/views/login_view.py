@@ -59,7 +59,7 @@ class LoginView(ctk.CTkFrame):
         brand_txt.pack(side="left", padx=(14, 0))
         ctk.CTkLabel(
             brand_txt,
-            text="AegisBank ATM",
+            text="VAULTXBANK ATM",
             font=FONTS["h1"],
             text_color=COLORS["text_primary"],
             anchor="w",
