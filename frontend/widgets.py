@@ -309,7 +309,7 @@ class SidebarNav(ctk.CTkFrame):
         titles.pack(side="left", padx=(12, 0))
         ctk.CTkLabel(
             titles,
-            text="VAULTXBank ATM",
+            text="VAULTX BANK ATM",
             font=FONTS["h3"],
             text_color=COLORS["text_primary"],
             anchor="w",

@@ -96,7 +96,7 @@ class CustomerOverviewPanel(ctk.CTkFrame):
         c_top.pack(fill="x", padx=20, pady=(16, 8))
         ctk.CTkLabel(
             c_top,
-            text="VAULTXBANK PLATINUM",
+            text="VAULTX BANK PLATINUM",
             font=FONTS["small_bold"],
             text_color=COLORS["cyan"],
         ).pack(side="left")

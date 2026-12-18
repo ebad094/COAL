@@ -59,7 +59,7 @@ class LoginView(ctk.CTkFrame):
         brand_txt.pack(side="left", padx=(14, 0))
         ctk.CTkLabel(
             brand_txt,
-            text="VAULTXBANK ATM",
+            text="VAULTX BANK ATM",
             font=FONTS["h1"],
             text_color=COLORS["text_primary"],
             anchor="w",
@@ -84,7 +84,7 @@ class LoginView(ctk.CTkFrame):
         ctk.CTkLabel(
             left,
             text=(
-                "Welcome to the AegisBank ATM platform. Every balance check, "
+                "Welcome to the VAULTX BANK ATM platform. Every balance check, "
                 "account creation, deposit, and withdrawal is validated and "
                 "persisted directly by the Irvine32 Assembly banking engine."
             ),

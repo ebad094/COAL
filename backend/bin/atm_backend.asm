@@ -89,7 +89,7 @@ defaultAdminPin     BYTE "1234", 0
 adminDisplayName    BYTE "ATM System Administrator", 0
 
 ; Seed starter accounts (created only on first initialization)
-seedName1           BYTE "MUHAMMAD Ebad", 0
+seedName1           BYTE "MUHAMMAD EBAD", 0
 seedPin1            BYTE "1111", 0
 seedContact1        BYTE "+92-313-1234567", 0
 
@@ -97,7 +97,7 @@ seedName2           BYTE "ASIM JADOON", 0
 seedPin2            BYTE "2222", 0
 seedContact2        BYTE "+92-321-9845120", 0
 
-seedName3           BYTE "SYED BILAL HAIDER SHAH", 0
+seedName3           BYTE "BILAL HAIDER SHAH", 0
 seedPin3            BYTE "3333", 0
 seedContact3        BYTE "+92-333-7712045", 0
 

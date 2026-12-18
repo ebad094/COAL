@@ -1,4 +1,4 @@
-# AegisBank ATM Management System
+# VAULTX BANK ATM Management System
 
 A full-stack **Computer Organization & Assembly Language (COAL)** university project featuring a **MASM x86 Assembly + Irvine32** banking backend and a modern **Python CustomTkinter** fintech interface.
 
@@ -37,6 +37,6 @@ A full-stack **Computer Organization & Assembly Language (COAL)** university pro
 
 - **Administrator PIN:** `1234`
 - **Starter Customer Accounts (seeded on initial run):**
-  - `10010001` | PIN `1111` (Ayesha Khan)
-  - `10010002` | PIN `2222` (Hamza Siddiqui)
-  - `10010003` | PIN `3333` (Zainab Tariq)
+  - `10010001` | PIN `1111` (MUHAMMAD EBAD)
+  - `10010002` | PIN `2222` (ASIM JADOON)
+  - `10010003` | PIN `3333` (BILAL HAIDER SHAH)

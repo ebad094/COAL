@@ -21,7 +21,7 @@ class ATMApp(ctk.CTk):
         ctk.set_appearance_mode("dark")
         ctk.set_default_color_theme("blue")
 
-        self.title("VAULTXBank ATM — Premium ATM Management System (MASM + CustomTkinter)")
+        self.title("VAULTX BANK ATM — Premium ATM Management System (MASM + CustomTkinter)")
         self.geometry("1280x800")
         self.minsize(1080, 680)
         self.configure(fg_color=COLORS["bg_primary"])
